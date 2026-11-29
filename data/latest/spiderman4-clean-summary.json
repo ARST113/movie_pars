@@ -1,7 +1,7 @@
 {
-  "rows": 793,
+  "rows": 794,
   "classes": {
-    "unallocated": 793
+    "unallocated": 794
   },
   "clean_target": {
     "revenue": 0.0,
@@ -20,7 +20,7 @@
   },
   "unallocated": {
     "revenue": 0.0,
-    "sessions": 207947.0,
+    "sessions": 208085.0,
     "viewers": 0.0
   },
   "target": "Человек-паук 4",
