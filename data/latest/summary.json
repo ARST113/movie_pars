@@ -1,6 +1,6 @@
 {
-  "collected_at_msk": "2026-12-08T08:44:47+03:00",
-  "job_id": "830411b9217643039ca602d1cff03940",
+  "collected_at_msk": "2026-12-09T01:22:48+03:00",
+  "job_id": "a62af4f098f041af9e61ae93b611fe37",
   "request": {
     "films": [
       {
@@ -65,7 +65,7 @@
       }
     ],
     "period_start": "2026-08-20",
-    "period_end": "2026-12-08",
+    "period_end": "2026-12-09",
     "auto_period": false,
     "filters": {
       "regions": [],
@@ -97,23 +97,23 @@
     "films_fuzzy": 0,
     "films_not_found": 2,
     "errors": 2,
-    "cinemas": 372,
+    "cinemas": 373,
     "cinemas_are_unique": false,
     "halls_are_unique": false,
     "sessions_are_individual": false,
     "cities": 0,
     "regions": 0,
-    "halls": 1209,
-    "sessions": 106245,
-    "tickets": 3212276.0,
-    "revenue": 1968051437.0,
+    "halls": 1212,
+    "sessions": 106546,
+    "tickets": 3218726.0,
+    "revenue": 1971411224.0,
     "period_start": "2026-08-20",
-    "period_end": "2026-12-08"
+    "period_end": "2026-12-09"
   },
   "counts": {
     "films": 10,
     "metadata": 10,
-    "daily_stats": 886,
+    "daily_stats": 894,
     "daily_schedule": 802,
     "hourly_schedule": 802,
     "real_sessions": 0,
