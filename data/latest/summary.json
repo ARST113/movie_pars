@@ -1,6 +1,6 @@
 {
-  "collected_at_msk": "2026-12-27T03:42:18+03:00",
-  "job_id": "99585622396b46269e20c38df08e55ee",
+  "collected_at_msk": "2026-12-27T14:46:54+03:00",
+  "job_id": "a311c600e7a9412abc87bbb865c69864",
   "request": {
     "films": [
       {
@@ -103,10 +103,10 @@
     "sessions_are_individual": false,
     "cities": 0,
     "regions": 0,
-    "halls": 1302,
-    "sessions": 110904,
-    "tickets": 3294497.0,
-    "revenue": 2013322370.0,
+    "halls": 1304,
+    "sessions": 110958,
+    "tickets": 3297781.0,
+    "revenue": 2015274414.0,
     "period_start": "2026-08-20",
     "period_end": "2026-12-27"
   },
