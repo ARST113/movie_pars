@@ -1,0 +1,122 @@
+{
+  "collected_at_msk": "2026-12-30T01:47:13+03:00",
+  "job_id": "f2db32d9ef504695991e395fdd2b5d6c",
+  "request": {
+    "allow_fuzzy": false,
+    "auto_period": false,
+    "films": [
+      {
+        "id": "",
+        "name": "",
+        "query": "Прощание"
+      },
+      {
+        "id": "",
+        "name": "",
+        "query": "Эй, человек!"
+      },
+      {
+        "id": "",
+        "name": "",
+        "query": "Матч Акпарса"
+      },
+      {
+        "id": "",
+        "name": "",
+        "query": "Соната"
+      },
+      {
+        "id": "",
+        "name": "",
+        "query": "Три добрых дела"
+      },
+      {
+        "id": "",
+        "name": "",
+        "query": "Сколько весит облако?"
+      },
+      {
+        "id": "",
+        "name": "",
+        "query": "Край вдохновения"
+      },
+      {
+        "id": "",
+        "name": "",
+        "query": "Авиарежим"
+      },
+      {
+        "id": "",
+        "name": "",
+        "query": "Историю не изменить"
+      },
+      {
+        "id": "",
+        "name": "",
+        "query": "Остановка"
+      },
+      {
+        "id": "",
+        "name": "",
+        "query": "Рыжий очкарик"
+      },
+      {
+        "id": "",
+        "name": "",
+        "query": "Снегур"
+      }
+    ],
+    "filters": {
+      "cinema_ids": [],
+      "cinema_names": [],
+      "cities": [],
+      "regions": []
+    },
+    "include": [
+      "daily_schedule",
+      "daily_stats",
+      "hourly_schedule",
+      "metadata"
+    ],
+    "options": {
+      "daily_rospis": true,
+      "daily_schedule": true,
+      "daily_stats": true,
+      "hourly_rospis": true,
+      "hourly_schedule": true,
+      "metadata": true,
+      "sessions": false
+    },
+    "period_end": "2026-12-30",
+    "period_start": "2026-08-20"
+  },
+  "summary": {
+    "cinemas": 380,
+    "cinemas_are_unique": false,
+    "cities": 0,
+    "errors": 2,
+    "films_exact": 10,
+    "films_fuzzy": 0,
+    "films_matched": 10,
+    "films_not_found": 2,
+    "films_requested": 12,
+    "halls": 1341,
+    "halls_are_unique": false,
+    "period_end": "2026-12-30",
+    "period_start": "2026-08-20",
+    "regions": 0,
+    "revenue": 2034962151.0,
+    "sessions": 112659,
+    "sessions_are_individual": false,
+    "tickets": 3336774.0
+  },
+  "counts": {
+    "films": 10,
+    "metadata": 10,
+    "daily_stats": 1062,
+    "daily_schedule": 802,
+    "hourly_schedule": 802,
+    "real_sessions": 0,
+    "errors": 2
+  }
+}

@@ -1,77 +1,76 @@
 {
-  "collected_at_msk": "2026-12-29T16:30:44+03:00",
-  "job_id": "82eefceec96c49a6b81377d733d4ee78",
+  "collected_at_msk": "2026-12-30T01:47:13+03:00",
+  "job_id": "f2db32d9ef504695991e395fdd2b5d6c",
   "request": {
+    "allow_fuzzy": false,
+    "auto_period": false,
     "films": [
       {
-        "query": "Прощание",
         "id": "",
-        "name": ""
+        "name": "",
+        "query": "Прощание"
       },
       {
-        "query": "Эй, человек!",
         "id": "",
-        "name": ""
+        "name": "",
+        "query": "Эй, человек!"
       },
       {
-        "query": "Матч Акпарса",
         "id": "",
-        "name": ""
+        "name": "",
+        "query": "Матч Акпарса"
       },
       {
-        "query": "Соната",
         "id": "",
-        "name": ""
+        "name": "",
+        "query": "Соната"
       },
       {
-        "query": "Три добрых дела",
         "id": "",
-        "name": ""
+        "name": "",
+        "query": "Три добрых дела"
       },
       {
-        "query": "Сколько весит облако?",
         "id": "",
-        "name": ""
+        "name": "",
+        "query": "Сколько весит облако?"
       },
       {
-        "query": "Край вдохновения",
         "id": "",
-        "name": ""
+        "name": "",
+        "query": "Край вдохновения"
       },
       {
-        "query": "Авиарежим",
         "id": "",
-        "name": ""
+        "name": "",
+        "query": "Авиарежим"
       },
       {
-        "query": "Историю не изменить",
         "id": "",
-        "name": ""
+        "name": "",
+        "query": "Историю не изменить"
       },
       {
-        "query": "Остановка",
         "id": "",
-        "name": ""
+        "name": "",
+        "query": "Остановка"
       },
       {
-        "query": "Рыжий очкарик",
         "id": "",
-        "name": ""
+        "name": "",
+        "query": "Рыжий очкарик"
       },
       {
-        "query": "Снегур",
         "id": "",
-        "name": ""
+        "name": "",
+        "query": "Снегур"
       }
     ],
-    "period_start": "2026-08-20",
-    "period_end": "2026-12-29",
-    "auto_period": false,
     "filters": {
-      "regions": [],
-      "cities": [],
       "cinema_ids": [],
-      "cinema_names": []
+      "cinema_names": [],
+      "cities": [],
+      "regions": []
     },
     "include": [
       "daily_schedule",
@@ -79,41 +78,42 @@
       "hourly_schedule",
       "metadata"
     ],
-    "allow_fuzzy": false,
     "options": {
-      "metadata": true,
-      "daily_stats": true,
-      "daily_schedule": true,
-      "hourly_schedule": true,
-      "sessions": false,
       "daily_rospis": true,
-      "hourly_rospis": true
-    }
+      "daily_schedule": true,
+      "daily_stats": true,
+      "hourly_rospis": true,
+      "hourly_schedule": true,
+      "metadata": true,
+      "sessions": false
+    },
+    "period_end": "2026-12-30",
+    "period_start": "2026-08-20"
   },
   "summary": {
-    "films_requested": 12,
-    "films_matched": 10,
+    "cinemas": 380,
+    "cinemas_are_unique": false,
+    "cities": 0,
+    "errors": 2,
     "films_exact": 10,
     "films_fuzzy": 0,
+    "films_matched": 10,
     "films_not_found": 2,
-    "errors": 2,
-    "cinemas": 379,
-    "cinemas_are_unique": false,
+    "films_requested": 12,
+    "halls": 1341,
     "halls_are_unique": false,
-    "sessions_are_individual": false,
-    "cities": 0,
-    "regions": 0,
-    "halls": 1320,
-    "sessions": 112025,
-    "tickets": 3319168.0,
-    "revenue": 2026505708.0,
+    "period_end": "2026-12-30",
     "period_start": "2026-08-20",
-    "period_end": "2026-12-29"
+    "regions": 0,
+    "revenue": 2034962151.0,
+    "sessions": 112659,
+    "sessions_are_individual": false,
+    "tickets": 3336774.0
   },
   "counts": {
     "films": 10,
     "metadata": 10,
-    "daily_stats": 1053,
+    "daily_stats": 1062,
     "daily_schedule": 802,
     "hourly_schedule": 802,
     "real_sessions": 0,
