@@ -1,6 +1,6 @@
 {
-  "collected_at_msk": "2027-01-01T16:51:58+03:00",
-  "job_id": "592be666071642f1922761c0b6302c7d",
+  "collected_at_msk": "2027-01-02T01:45:35+03:00",
+  "job_id": "90ec83a9a9474fe485b08a209d4de1c0",
   "request": {
     "allow_fuzzy": false,
     "auto_period": false,
@@ -87,7 +87,7 @@
       "metadata": true,
       "sessions": false
     },
-    "period_end": "2027-01-01",
+    "period_end": "2027-01-02",
     "period_start": "2026-08-20"
   },
   "summary": {
@@ -102,18 +102,18 @@
     "films_requested": 12,
     "halls": 1362,
     "halls_are_unique": false,
-    "period_end": "2027-01-01",
+    "period_end": "2027-01-02",
     "period_start": "2026-08-20",
     "regions": 0,
-    "revenue": 2049117781.0,
-    "sessions": 113491,
+    "revenue": 2049501091.0,
+    "sessions": 113507,
     "sessions_are_individual": false,
-    "tickets": 3365654.0
+    "tickets": 3366342.0
   },
   "counts": {
     "films": 10,
     "metadata": 10,
-    "daily_stats": 1070,
+    "daily_stats": 1072,
     "daily_schedule": 802,
     "hourly_schedule": 802,
     "real_sessions": 0,
